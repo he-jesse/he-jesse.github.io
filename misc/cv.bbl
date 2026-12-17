@@ -205,6 +205,7 @@
       \field{labeltitlesource}{title}
       \field{eprintclass}{cs.AI}
       \field{eprinttype}{arXiv}
+      \field{note}{(Preprint)}
       \field{title}{Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures}
       \field{year}{2026}
       \true{nocite}
@@ -266,6 +267,7 @@
       \field{addendum}{(*Equal Contribution)}
       \field{eprintclass}{math.ST}
       \field{eprinttype}{arXiv}
+      \field{note}{(Preprint)}
       \field{title}{Robust boundary detection and density estimation using doubly stochastic scaling of the {Gaussian} kernel}
       \field{year}{2026}
       \true{nocite}
