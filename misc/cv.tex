@@ -6,11 +6,11 @@
     maxbibnames=99,
     uniquelist=false,
     style=authoryear,
-    backend=bibtex,
+    backend=biber,
     sorting=none]{biblatex}
 \recomputelengths
-\moderncvtheme[blue]{classic}
 \addbibresource{publications.bib}
+\moderncvtheme[blue]{classic}
 \setlength{\hintscolumnwidth}{1in}
 
 \DefineBibliographyStrings{english}{
@@ -129,11 +129,16 @@
 
 \cventry{SU2023-}{Graduate Student Researcher}
     {Halıcıoğlu Data Science Institute, UC San Diego}
-    {San Diego, CA}{}{}
+    {San Diego, CA}{}{Supervised by Yusu Wang, Gal Mishne}
 
 \cventry{SU2021}{Emerging Issues in Cybersecurity REU}
     {New Mexico Tech}
     {Sorocco, NM (remote)}{}{Supervised by Subhasish Mazumdar}
+
+\nocite{*}
+\boldname{He}{Jesse}{J.}
+\printbibliography[keyword={publications}, title={Publications}]
+\printbibliography[keyword={preprints}, title={Preprints and Extended Abstracts}]
 
 \section*{Teaching}
 
@@ -156,49 +161,31 @@
     {The Ohio State University Media, Marketing, and Communications Scholars}{}{}{}
 \cvline{SP2020}{Introduction to \LaTeX}
 
-\section*{Awards}
+\section*{Selected Research Presentations}
+\cventry{LoG 2026}{Linear Tropical Neural Algorithmic Reasoning}{Learning on Graphs Conference 2026}{(Poster)}{}{}{}
+\cventry{MDS 2026}{Local Manifold Explanations with Tangent Space Regression}{SIAM Conference on Mathematics of Data Science 2026}{(Oral)}{}{}{}
+\cventry{NPGML 2026}{Mechanistic Interpretability for Neural Algorithmic Reasoning}{New Perspectives in Graph Machine Learning at NeurIPS 2026}{(Poster)}{}{}{}
+\cventry{KDD 2025}{Explaining GNN Explanations with Edge Gradients}{ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2025}{(Oral)}{}{}{}
+
+\section*{Selected Awards}
 
 \cvline{2026}{ICML Gold Reviewer}
 \cvline{2024}{Qualcomm Innovation Fellowship (with Zhishang Luo for \emph{Explainable Graph Learning for Property Prediction on Netlist Representations})}
 
-\nocite{*}
-\boldname{He}{Jesse}{J.}
-\printbibliography[title={Publications}]
+\section*{Mentoring}
+\cventry{2026}{UCSD REU in Interdisciplinary AI}{University of California, San Diego}{}{}{Mentored two undergraduate students for project on Explainable Bottom-Up Manifold Learning}
+\cventry{AU 2025}{EnCORE FINDS Advanced Program}{University of California, San Diego}{}{}{Mentored a high school student for project on training shortest path GNNs}
 
-% \section*{Service}
+\section*{Reviewing and Service}
+\cvline{Reviewer}{International Conference on Learning Representations 2027}
+\cvline{Reviewer}{Conference on Neural Information Processing Systems 2026}
+\cvline{Reviewer}{Conference on Topology, Algebra, and Geometry in Data Science 2026}
+\cvline{Reviewer}{International Conference on Machine Learning 2026}
+\cvline{Reviewer}{New Perspectives in Graph Machine Learning at NeurIPS 2026}
+\cvline{Volunteer}{ACM SIGKDD Conference on Knowledge Discovery and Data Mining 2025}
 
-% \cvline{}{Add service once I have e.g. reviewed conference submissions or been on a student committee}
-
-% \newpage
-% \section*{Presentations}
-
-% \subsection*{Conference Presentations}
-
-% \cvline{27 Oct. 2021}{``Using Polygonal Data Clusters to Investigate LIME,''
-%     14th International Conference on Information Society (i-Society).
-%     Dún Laoghaire, Ireland (virtual), October 2021.}
-
-% \subsection*{Seminar Presentations}
-
-% \cvline{\emph{Reading Classics} SP2022}{``A History of Curvature''}
-% \cvline{\emph{What Is...?} SU2021}{``What Is Arrow's Impossibility Theorem?''}
-% \cvline{\emph{Reading Classics} SP2021}{``A History of Computational Linear Algebra:
-%     The Theory of Tables of Numbers Through Time''}
-% \cvline{\emph{Reading Classics} AU2020}{``Tuning, Temperament, Timbre, and Twos:
-%     Why Rectifying Resonant Ratios Requires Roots''}
-% \cvline{\emph{Reading Classics} SP2020}
-%     {``Deduced and Demonstrated Difficulties in Democratically Determining Decisions''}
-
-% \section*{Skills}
-% \cvline{Programming Languages}{Python, Matlab, R, C, C++, C\#, Java}
-% \cvline{Machine Learning}{PyTorch, PyTorch Geometric, Manifold Learning}
-% \cvline{Other}{Git, \LaTeX, Max/MSP/Jitter, Cockos REAPER}
-
-% \section*{Languages}
-% \cvtripleitem{Mandarin}{Conversational}{Japanese}{Basic}{Spanish}{Basic}
-
-% \section*{Other Interests}
-% % \cvline{Data Science}{Interpretable Graph Learning,
-% % Manifold Learning, Topological Data Analysis}
-% \cvline{}{Digital Music Synthesis, Music Theory and Composition}
+\section*{Other Interests}
+% \cvline{Data Science}{Interpretable Graph Learning,
+% Manifold Learning, Topological Data Analysis}
+\cvline{}{Digital Music Synthesis, Music Theory and Composition}
 \end{document}

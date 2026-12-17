@@ -3,8 +3,8 @@
 % Do not modify the above lines!
 %
 % This is an auxiliary file used by the 'biblatex' package.
-% This file may safely be deleted. It will be recreated as
-% required.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
 %
 \begingroup
 \makeatletter
@@ -16,479 +16,696 @@
   {}
 \endgroup
 
-\datalist[entry]{none/global//global/global/global}
-  \entry{chen2026neuralalgorithmicreasoninggraph}{misc}{}{}
-    \name{author}{5}{}{%
-      {{hash=CS}{%
-         family={Chen},
-         familyi={C\bibinitperiod},
-         given={Samantha},
-         giveni={S\bibinitperiod},
-      }}%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=CC}{%
-         family={Clougherty},
-         familyi={C\bibinitperiod},
-         given={Coleman},
-         giveni={C\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-      {{hash=HC}{%
-         family={Holtz},
-         familyi={H\bibinitperiod},
-         given={Chester},
-         giveni={C\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{CS+1}
-    \strng{fullhash}{CSHJCCMGHC1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2026}
-    \field{labeldatesource}{}
-    \verb{eprint}
-    \verb 2610.07255
-    \endverb
-    \field{note}{(In Submission)}
-    \field{title}{Neural Algorithmic Reasoning for Graph Saddle Point Problems}
-    \verb{url}
-    \verb https://arxiv.org/abs/2610.07255
-    \endverb
-    \field{eprinttype}{arXiv}
-    \field{eprintclass}{cs.LG}
-    \field{year}{2026}
-  \endentry
 
-  \entry{he2026minarmechanisticinterpretabilityneural}{misc}{}{}
-    \name{author}{7}{}{%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=JH}{%
-         family={Jenne},
-         familyi={J\bibinitperiod},
-         given={Helen},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=VM}{%
-         family={Vargas},
-         familyi={V\bibinitperiod},
-         given={Max},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=BD}{%
-         family={Brown},
-         familyi={B\bibinitperiod},
-         given={Davis},
-         giveni={D\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-      {{hash=WY}{%
-         family={Wang},
-         familyi={W\bibinitperiod},
-         given={Yusu},
-         giveni={Y\bibinitperiod},
-      }}%
-      {{hash=KH}{%
-         family={Kvinge},
-         familyi={K\bibinitperiod},
-         given={Henry},
-         giveni={H\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{HJ+1}
-    \strng{fullhash}{HJJHVMBDMGWYKH1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2026}
-    \field{labeldatesource}{}
-    \verb{eprint}
-    \verb 2602.21442
-    \endverb
-    \field{note}{(In Submission)}
-    \field{title}{MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning}
-    \verb{url}
-    \verb https://arxiv.org/abs/2602.21442
-    \endverb
-    \field{eprinttype}{arXiv}
-    \field{eprintclass}{cs.LG}
-    \field{year}{2026}
-  \endentry
-
-  \entry{kohli2026robustboundarydetectiondensity}{misc}{}{}
-    \name{author}{5}{}{%
-      {{hash=KD}{%
-         family={Kohli},
-         familyi={K\bibinitperiod},
-         given={Dhruv},
-         giveni={D\bibinitperiod},
-      }}%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=HC}{%
-         family={Holtz},
-         familyi={H\bibinitperiod},
-         given={Chester},
-         giveni={C\bibinitperiod},
-      }}%
-      {{hash=CA}{%
-         family={Cloninger},
-         familyi={C\bibinitperiod},
-         given={Alexander},
-         giveni={A\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{KD+1}
-    \strng{fullhash}{KDHJHCCAMG1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2026}
-    \field{labeldatesource}{}
-    \field{addendum}{(Equal Contribution)}
-    \verb{eprint}
-    \verb 2411.18942
-    \endverb
-    \field{note}{(In Submission)}
-    \field{title}{Robust boundary detection and density estimation using doubly stochastic scaling of the {Gaussian} kernel}
-    \verb{url}
-    \verb https://arxiv.org/abs/2411.18942
-    \endverb
-    \field{eprinttype}{arXiv}
-    \field{eprintclass}{math.ST}
-    \field{year}{2026}
-  \endentry
-
-  \entry{he2026local}{inproceedings}{}{}
-    \name{author}{3}{}{%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=WY}{%
-         family={Wang},
-         familyi={W\bibinitperiod},
-         given={Yusu},
-         giveni={Y\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{HJWYMG1}
-    \strng{fullhash}{HJWYMG1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2026}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of the 2nd Conference on Topology, Algebra, and Geometry in Data Science (TAG-DS 2026)}
-    \field{title}{Local Manifold Explanations with Tangent Space Regression}
-    \verb{url}
-    \verb https://proceedings.mlr.press/v334/he26a.html
-    \endverb
-    \verb{file}
-    \verb https://raw.githubusercontent.com/mlresearch/v334/main/assets/he26a/h
-    \verb e26a.pdf
-    \endverb
-    \field{year}{2026}
-  \endentry
-
-  \entry{jenne2026even}{inproceedings}{}{}
-    \name{author}{5}{}{%
-      {{hash=JH}{%
-         family={Jenne},
-         familyi={J\bibinitperiod},
-         given={Helen},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=BD}{%
-         family={Brown},
-         familyi={B\bibinitperiod},
-         given={Davis},
-         giveni={D\bibinitperiod},
-      }}%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=VM}{%
-         family={Vargas},
-         familyi={V\bibinitperiod},
-         given={Max},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=KH}{%
-         family={Kvinge},
-         familyi={K\bibinitperiod},
-         given={Henry},
-         giveni={H\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{JH+1}
-    \strng{fullhash}{JHBDHJVMKH1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2026}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of the 2nd Conference on Topology, Algebra, and Geometry in Data Science (TAG-DS 2026)}
-    \field{note}{(Spotlight)}
-    \field{title}{Even with {AI}, Bijection Discovery is Still Hard: The Opportunities and Challenges of {OpenEvolve} for Novel Bijection Construction}
-    \verb{url}
-    \verb https://proceedings.mlr.press/v334/jenne26a.html
-    \endverb
-    \verb{file}
-    \verb https://raw.githubusercontent.com/mlresearch/v334/main/assets/jenne26
-    \verb a/jenne26a.pdf
-    \endverb
-    \field{year}{2026}
-  \endentry
-
-  \entry{he2025explaining}{inproceedings}{}{}
-    \name{author}{4}{}{%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=RA}{%
-         family={Rafiey},
-         familyi={R\bibinitperiod},
-         given={Akbar},
-         giveni={A\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-      {{hash=WY}{%
-         family={Wang},
-         familyi={W\bibinitperiod},
-         given={Yusu},
-         giveni={Y\bibinitperiod},
-      }}%
-    }
-    \list{publisher}{1}{%
-      {Association for Computing Machinery}%
-    }
-    \strng{namehash}{HJ+1}
-    \strng{fullhash}{HJRAMGWY1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2025}
-    \field{extradate}{2}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2}
-    \verb{doi}
-    \verb 10.1145/3711896.3736947
-    \endverb
-    \field{title}{Explaining {GNN} Explanations with Edge Gradients}
-    \verb{url}
-    \verb https://doi.org/10.1145/3711896.3736947
-    \endverb
-    \field{year}{2025}
-  \endentry
-
-  \entry{he2025machinesmathematicalmutationsusing}{inproceedings}{}{}
-    \name{author}{7}{}{%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=JH}{%
-         family={Jenne},
-         familyi={J\bibinitperiod},
-         given={Helen},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=CH}{%
-         family={Chau},
-         familyi={C\bibinitperiod},
-         given={Herman},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=BD}{%
-         family={Brown},
-         familyi={B\bibinitperiod},
-         given={Davis},
-         giveni={D\bibinitperiod},
-      }}%
-      {{hash=RM}{%
-         family={Raugas},
-         familyi={R\bibinitperiod},
-         given={Mark},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=BSC}{%
-         family={Billey},
-         familyi={B\bibinitperiod},
-         given={Sara\bibnamedelima C.},
-         giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod},
-      }}%
-      {{hash=KH}{%
-         family={Kvinge},
-         familyi={K\bibinitperiod},
-         given={Henry},
-         giveni={H\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{HJ+1}
-    \strng{fullhash}{HJJHCHBDRMBSCKH1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2025}
-    \field{extradate}{1}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of the 42nd International Conference on Machine Learning}
-    \field{title}{Machines and Mathematical Mutations: Using {GNN}s to Characterize Quiver Mutation Classes}
-    \verb{url}
-    \verb https://proceedings.mlr.press/v267/he25g.html
-    \endverb
-    \verb{file}
-    \verb https://raw.githubusercontent.com/mlresearch/v267/main/assets/he25g/h
-    \verb e25g.pdf
-    \endverb
-    \field{year}{2025}
-  \endentry
-
-  \entry{chau2025machinelearningmeetsalgebraic}{inproceedings}{}{}
-    \name{author}{7}{}{%
-      {{hash=CH}{%
-         family={Chau},
-         familyi={C\bibinitperiod},
-         given={Herman},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=JH}{%
-         family={Jenne},
-         familyi={J\bibinitperiod},
-         given={Helen},
-         giveni={H\bibinitperiod},
-      }}%
-      {{hash=BD}{%
-         family={Brown},
-         familyi={B\bibinitperiod},
-         given={Davis},
-         giveni={D\bibinitperiod},
-      }}%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=RM}{%
-         family={Raugas},
-         familyi={R\bibinitperiod},
-         given={Mark},
-         giveni={M\bibinitperiod},
-      }}%
-      {{hash=BSC}{%
-         family={Billey},
-         familyi={B\bibinitperiod},
-         given={Sara\bibnamedelima C.},
-         giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod},
-      }}%
-      {{hash=KH}{%
-         family={Kvinge},
-         familyi={K\bibinitperiod},
-         given={Henry},
-         giveni={H\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{CH+1}
-    \strng{fullhash}{CHJHBDHJRMBSCKH1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2025}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of the 42nd International Conference on Machine Learning}
-    \field{note}{(Oral)}
-    \field{title}{Machine Learning meets Algebraic Combinatorics: A Suite of Datasets Capturing Research-level Conjecturing Ability in Pure Mathematics}
-    \verb{url}
-    \verb https://proceedings.mlr.press/v267/chau25a.html
-    \endverb
-    \verb{file}
-    \verb https://raw.githubusercontent.com/mlresearch/v267/main/assets/chau25a
-    \verb /chau25a.pdf
-    \endverb
-    \field{year}{2025}
-  \endentry
-
-  \entry{he2023product}{inproceedings}{}{}
-    \name{author}{3}{}{%
-      {{hash=HJ}{%
-         family={He},
-         familyi={H\bibinitperiod},
-         given={J.},
-         giveni={J\bibinitperiod},
-      }}%
-      {{hash=BT}{%
-         family={Brug\`ere},
-         familyi={B\bibinitperiod},
-         given={Tristan},
-         giveni={T\bibinitperiod},
-      }}%
-      {{hash=MG}{%
-         family={Mishne},
-         familyi={M\bibinitperiod},
-         given={Gal},
-         giveni={G\bibinitperiod},
-      }}%
-    }
-    \strng{namehash}{HJBTMG1}
-    \strng{fullhash}{HJBTMG1}
-    \field{labelnamesource}{author}
-    \field{labeltitlesource}{title}
-    \field{labelyear}{2023}
-    \field{labeldatesource}{}
-    \field{booktitle}{Proceedings of 2nd Annual Workshop on Topology, Algebra, and Geometry in Machine Learning (TAG-ML)}
-    \field{title}{Product Manifold Learning with Independent Coordinate Selection}
-    \verb{url}
-    \verb https://proceedings.mlr.press/v221/he23a.html
-    \endverb
-    \verb{file}
-    \verb https://proceedings.mlr.press/v221/he23a/he23a.pdf
-    \endverb
-    \field{year}{2023}
-  \endentry
-\enddatalist
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{chen2026neuralalgorithmicreasoninggraph}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=67b1f81fa1dadace20a5b249b9a9b3db}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Samantha},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9b2e2e8e06d1e523183430d434da8eeb}{%
+           family={Clougherty},
+           familyi={C\bibinitperiod},
+           given={Coleman},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c31c8214f544c0de18f0d4f0c9ae9a92}{%
+           family={Holtz},
+           familyi={H\bibinitperiod},
+           given={Chester},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{dbc90f4eb7ceb6b7d7f7e7303e0aa1f7}
+      \strng{fullhash}{353961e756a89c06a0baa788eb0b77da}
+      \strng{fullhashraw}{353961e756a89c06a0baa788eb0b77da}
+      \strng{bibnamehash}{353961e756a89c06a0baa788eb0b77da}
+      \strng{authorbibnamehash}{353961e756a89c06a0baa788eb0b77da}
+      \strng{authornamehash}{dbc90f4eb7ceb6b7d7f7e7303e0aa1f7}
+      \strng{authorfullhash}{353961e756a89c06a0baa788eb0b77da}
+      \strng{authorfullhashraw}{353961e756a89c06a0baa788eb0b77da}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.LG}
+      \field{eprinttype}{arXiv}
+      \field{note}{(Accepted to ICLR 2027)}
+      \field{title}{Neural Algorithmic Reasoning for Graph Saddle Point Problems}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2610.07255
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2610.07255
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2610.07255
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{he2026minarmechanisticinterpretabilityneural}{misc}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c342eb66b8709925be7cafed1503dae}{%
+           family={Vargas},
+           familyi={V\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0496a8f538c5589166eac64006d217b0}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Davis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fed5f88670059b51be0c9cbe3b404b5e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yusu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{fullhash}{287ac68ee5533943476b4e0a09ff65b6}
+      \strng{fullhashraw}{287ac68ee5533943476b4e0a09ff65b6}
+      \strng{bibnamehash}{287ac68ee5533943476b4e0a09ff65b6}
+      \strng{authorbibnamehash}{287ac68ee5533943476b4e0a09ff65b6}
+      \strng{authornamehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{authorfullhash}{287ac68ee5533943476b4e0a09ff65b6}
+      \strng{authorfullhashraw}{287ac68ee5533943476b4e0a09ff65b6}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.LG}
+      \field{eprinttype}{arXiv}
+      \field{note}{(Accepted to ICLR 2027)}
+      \field{title}{MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2602.21442
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2602.21442
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2602.21442
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{jenne2026selectedbreakthroughsevaluatinglanguage}{misc}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0496a8f538c5589166eac64006d217b0}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Davis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b67c48df3c9709c5b85b027fad26994d}
+      \strng{fullhash}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \strng{fullhashraw}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \strng{bibnamehash}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \strng{authorbibnamehash}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \strng{authornamehash}{b67c48df3c9709c5b85b027fad26994d}
+      \strng{authorfullhash}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \strng{authorfullhashraw}{d81d735b2551ccb53e7c4a9d974bb8a5}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.AI}
+      \field{eprinttype}{arXiv}
+      \field{title}{Beyond Selected Breakthroughs: Evaluating Language Models on Randomly Sampled Mathematical Conjectures}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2610.40382
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2610.40382
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2610.40382
+      \endverb
+      \keyw{preprints}
+    \endentry
+    \entry{kohli2026robustboundarydetectiondensity}{misc}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=9dca779f1e89336c831e4714fc888911}{%
+           family={Kohli},
+           familyi={K\bibinitperiod},
+           given={Dhruv*},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5589ff28a897e23e1a23f5fa580c4564}{%
+           family={\textbf{J.\bibnamedelimi He}*},
+           familyi={J\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c31c8214f544c0de18f0d4f0c9ae9a92}{%
+           family={Holtz},
+           familyi={H\bibinitperiod},
+           given={Chester},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d7af19d004c456f9e01341b171f173d}{%
+           family={Cloninger},
+           familyi={C\bibinitperiod},
+           given={Alexander},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bf2b1e5de7d7ff1cd9322267273758c4}
+      \strng{fullhash}{7e24a60708db232e151ed54c9483873a}
+      \strng{fullhashraw}{7e24a60708db232e151ed54c9483873a}
+      \strng{bibnamehash}{7e24a60708db232e151ed54c9483873a}
+      \strng{authorbibnamehash}{7e24a60708db232e151ed54c9483873a}
+      \strng{authornamehash}{bf2b1e5de7d7ff1cd9322267273758c4}
+      \strng{authorfullhash}{7e24a60708db232e151ed54c9483873a}
+      \strng{authorfullhashraw}{7e24a60708db232e151ed54c9483873a}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{addendum}{(*Equal Contribution)}
+      \field{eprintclass}{math.ST}
+      \field{eprinttype}{arXiv}
+      \field{title}{Robust boundary detection and density estimation using doubly stochastic scaling of the {Gaussian} kernel}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2411.18942
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2411.18942
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2411.18942
+      \endverb
+      \keyw{preprints}
+    \endentry
+    \entry{he2026linear}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{fullhash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{fullhashraw}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{bibnamehash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{authorbibnamehash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{authornamehash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{authorfullhash}{0bca763e770b235dfa7391ad4c1b852d}
+      \strng{authorfullhashraw}{0bca763e770b235dfa7391ad4c1b852d}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{The Fifth Learning on Graphs Conference}
+      \field{note}{(Extended Abstract)}
+      \field{title}{Linear Tropical Neural Algorithmic Reasoning}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://openreview.net/forum?id=U0TN3WdHd1
+      \endverb
+      \verb{url}
+      \verb https://openreview.net/forum?id=U0TN3WdHd1
+      \endverb
+      \keyw{preprints}
+    \endentry
+    \entry{he2026local}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fed5f88670059b51be0c9cbe3b404b5e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yusu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{fullhash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{fullhashraw}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{bibnamehash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{authorbibnamehash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{authornamehash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{authorfullhash}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \strng{authorfullhashraw}{cd94cbbf95a6ba5c9f23c880721dea87}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2nd Conference on Topology, Algebra, and Geometry in Data Science (TAG-DS 2026)}
+      \field{title}{Local Manifold Explanations with Tangent Space Regression}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{file}
+      \verb https://raw.githubusercontent.com/mlresearch/v334/main/assets/he26a/he26a.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://proceedings.mlr.press/v334/he26a.html
+      \endverb
+      \verb{url}
+      \verb https://proceedings.mlr.press/v334/he26a.html
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{jenne2026even}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0496a8f538c5589166eac64006d217b0}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Davis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c342eb66b8709925be7cafed1503dae}{%
+           family={Vargas},
+           familyi={V\bibinitperiod},
+           given={Max},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b67c48df3c9709c5b85b027fad26994d}
+      \strng{fullhash}{17ad7674fe608d3d2c35a74ee7a63626}
+      \strng{fullhashraw}{17ad7674fe608d3d2c35a74ee7a63626}
+      \strng{bibnamehash}{17ad7674fe608d3d2c35a74ee7a63626}
+      \strng{authorbibnamehash}{17ad7674fe608d3d2c35a74ee7a63626}
+      \strng{authornamehash}{b67c48df3c9709c5b85b027fad26994d}
+      \strng{authorfullhash}{17ad7674fe608d3d2c35a74ee7a63626}
+      \strng{authorfullhashraw}{17ad7674fe608d3d2c35a74ee7a63626}
+      \field{extraname}{2}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 2nd Conference on Topology, Algebra, and Geometry in Data Science (TAG-DS 2026)}
+      \field{note}{(Spotlight)}
+      \field{title}{Even with {AI}, Bijection Discovery is Still Hard: The Opportunities and Challenges of {OpenEvolve} for Novel Bijection Construction}
+      \field{year}{2026}
+      \true{nocite}
+      \verb{file}
+      \verb https://raw.githubusercontent.com/mlresearch/v334/main/assets/jenne26a/jenne26a.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://proceedings.mlr.press/v334/jenne26a.html
+      \endverb
+      \verb{url}
+      \verb https://proceedings.mlr.press/v334/jenne26a.html
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{he2025explaining}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=63feeba8e7e40d8e945cd90df55d14a2}{%
+           family={Rafiey},
+           familyi={R\bibinitperiod},
+           given={Akbar},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fed5f88670059b51be0c9cbe3b404b5e}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Yusu},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Association for Computing Machinery}%
+      }
+      \strng{namehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{fullhash}{fa6c59ff070bc78e5592d8ca98d22002}
+      \strng{fullhashraw}{fa6c59ff070bc78e5592d8ca98d22002}
+      \strng{bibnamehash}{fa6c59ff070bc78e5592d8ca98d22002}
+      \strng{authorbibnamehash}{fa6c59ff070bc78e5592d8ca98d22002}
+      \strng{authornamehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{authorfullhash}{fa6c59ff070bc78e5592d8ca98d22002}
+      \strng{authorfullhashraw}{fa6c59ff070bc78e5592d8ca98d22002}
+      \field{extraname}{2}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2}
+      \field{title}{Explaining {GNN} Explanations with Edge Gradients}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1145/3711896.3736947
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1145/3711896.3736947
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1145/3711896.3736947
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{he2025machinesmathematicalmutationsusing}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd6a00ed5f25b44dd60e62614cafb1d9}{%
+           family={Chau},
+           familyi={C\bibinitperiod},
+           given={Herman},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0496a8f538c5589166eac64006d217b0}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Davis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddbe460be2eafce86a724c011765d321}{%
+           family={Raugas},
+           familyi={R\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd6c766e15c5d8623d7e21650d938799}{%
+           family={Billey},
+           familyi={B\bibinitperiod},
+           given={Sara\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{fullhash}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \strng{fullhashraw}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \strng{bibnamehash}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \strng{authorbibnamehash}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \strng{authornamehash}{6c9be5ae95fe8dd94af06e4558c3b203}
+      \strng{authorfullhash}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \strng{authorfullhashraw}{bdb5a7cdc313f4d134ac48ee8718dafe}
+      \field{extraname}{3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 42nd International Conference on Machine Learning}
+      \field{title}{Machines and Mathematical Mutations: Using {GNN}s to Characterize Quiver Mutation Classes}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{file}
+      \verb https://raw.githubusercontent.com/mlresearch/v267/main/assets/he25g/he25g.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://proceedings.mlr.press/v267/he25g.html
+      \endverb
+      \verb{url}
+      \verb https://proceedings.mlr.press/v267/he25g.html
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{chau2025machinelearningmeetsalgebraic}{inproceedings}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=dd6a00ed5f25b44dd60e62614cafb1d9}{%
+           family={Chau},
+           familyi={C\bibinitperiod},
+           given={Herman},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5252c5d4751fdac5e995d87a73a47da3}{%
+           family={Jenne},
+           familyi={J\bibinitperiod},
+           given={Helen},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0496a8f538c5589166eac64006d217b0}{%
+           family={Brown},
+           familyi={B\bibinitperiod},
+           given={Davis},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ddbe460be2eafce86a724c011765d321}{%
+           family={Raugas},
+           familyi={R\bibinitperiod},
+           given={Mark},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd6c766e15c5d8623d7e21650d938799}{%
+           family={Billey},
+           familyi={B\bibinitperiod},
+           given={Sara\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=769efe7a5fbdc47af0a6a9dc06b229b0}{%
+           family={Kvinge},
+           familyi={K\bibinitperiod},
+           given={Henry},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{914f3c7f187e546e3f7e4355a4edd54d}
+      \strng{fullhash}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \strng{fullhashraw}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \strng{bibnamehash}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \strng{authorbibnamehash}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \strng{authornamehash}{914f3c7f187e546e3f7e4355a4edd54d}
+      \strng{authorfullhash}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \strng{authorfullhashraw}{e4bef236ef5afe01f1c12f6cd2e241fa}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 42nd International Conference on Machine Learning}
+      \field{note}{(Oral)}
+      \field{title}{Machine Learning meets Algebraic Combinatorics: A Suite of Datasets Capturing Research-level Conjecturing Ability in Pure Mathematics}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{file}
+      \verb https://raw.githubusercontent.com/mlresearch/v267/main/assets/chau25a/chau25a.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://proceedings.mlr.press/v267/chau25a.html
+      \endverb
+      \verb{url}
+      \verb https://proceedings.mlr.press/v267/chau25a.html
+      \endverb
+      \keyw{publications}
+    \endentry
+    \entry{he2023product}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=de7dfb977f55ee1345f2cf9ebb763193}{%
+           family={He},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a7dda3ffaf65f71c3a843d557c51749c}{%
+           family={Brugère},
+           familyi={B\bibinitperiod},
+           given={Tristan},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09bb26ed88f9ebb2ef400e1cb6757867}{%
+           family={Mishne},
+           familyi={M\bibinitperiod},
+           given={Gal},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{fullhash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{fullhashraw}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{bibnamehash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{authorbibnamehash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{authornamehash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{authorfullhash}{40835d0cf6d5db0eeede6f28f0a23637}
+      \strng{authorfullhashraw}{40835d0cf6d5db0eeede6f28f0a23637}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of 2nd Annual Workshop on Topology, Algebra, and Geometry in Machine Learning (TAG-ML)}
+      \field{title}{Product Manifold Learning with Independent Coordinate Selection}
+      \field{year}{2023}
+      \true{nocite}
+      \verb{file}
+      \verb https://proceedings.mlr.press/v221/he23a/he23a.pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://proceedings.mlr.press/v221/he23a.html
+      \endverb
+      \verb{url}
+      \verb https://proceedings.mlr.press/v221/he23a.html
+      \endverb
+      \keyw{publications}
+    \endentry
+  \enddatalist
+\endrefsection
 \endinput
+
